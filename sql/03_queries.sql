@@ -20,3 +20,6 @@ GROUP BY grade;
 
 -- Query B
 -- Given the campus wide ID of a student, list all courses the student took and the grades.
+SELECT course.title, enrollment.grade
+FROM student, enrollment, course
+WHERE student.cwid = enrollment.cwid AND course.course_no = enrollment.course_no AND student.cwid = '';
