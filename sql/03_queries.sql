@@ -3,7 +3,7 @@
 -- For the Professors
 -- Query A
 -- Given the social security number of a professor, list the titles, classrooms, meeting days and time of his/her classes.
-SELECT course.title, section.classroom, section.meeting_days, section.begin_time 
+SELECT course.title, section.classroom, section.meeting_days, section.begin_time, section.end_time
 FROM professor, course, section 
 WHERE professor.ssn = section.prof_ssn AND section.course_no = course.course_no;
 
