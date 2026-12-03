@@ -3,7 +3,7 @@
 -- For the Professors
 -- Query A
 -- Given the social security number of a professor, list the titles, classrooms, meeting days and time of his/her classes.
-SELECT course.title, section.classroom, section.meeting_days, section.begin_time 
+SELECT course.title, section.classroom, section.meeting_days, section.begin_time, section.end_time
 FROM professor, course, section 
 WHERE professor.ssn = section.prof_ssn AND section.course_no = course.course_no;
 
@@ -17,6 +17,10 @@ GROUP BY grade;
 -- For the Students
 -- Query A
 -- Given a course number list the sections of the course, including the classrooms, the meeting days and time, and the number of students enrolled in each section.
+SELECT section.section_no, section.classroom, section.meeting_days, section.begin_time, section.end_time, COUNT(*) as enrollment_students
+FROM section, enrollment
+WHERE enrollment.course_no = section.course_no AND enrollment.section_no = section.section_no AND section.course_no = "CPSC131"
+GROUP BY section.section_no, section.course_no;
 
 -- Query B
 -- Given the campus wide ID of a student, list all courses the student took and the grades.
