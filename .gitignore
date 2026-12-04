@@ -1,1 +1,5 @@
 homepage/includes/config.php
+
+# local docker test setup
+docker/
+docker-compose.yml

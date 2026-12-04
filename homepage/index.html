@@ -1,2 +1,41 @@
-<?php
-// Index page for the homepage
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>University Database</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<h1>University Database</h1>
+
+<h2>Professors</h2>
+
+<h3>Class Schedule</h3>
+<form action="professor/schedule.php" method="get">
+    SSN: <input type="text" name="ssn">
+    <input type="submit" value="Search">
+</form>
+
+<h3>Grade Counts</h3>
+<form action="professor/grades.php" method="get">
+    Course Number: <input type="text" name="course_no">
+    Section Number: <input type="text" name="section_no">
+    <input type="submit" value="Search">
+</form>
+
+<h2>Students</h2>
+
+<h3>Course Sections</h3>
+<form action="student/sections.php" method="get">
+    Course Number: <input type="text" name="course_no">
+    <input type="submit" value="Search">
+</form>
+
+<h3>Transcript</h3>
+<form action="student/transcript.php" method="get">
+    CWID: <input type="text" name="cwid">
+    <input type="submit" value="Search">
+</form>
+
+</body>
+</html>
